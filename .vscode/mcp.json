@@ -1,0 +1,11 @@
+{
+    "servers": {
+        "my-mcp-server": {
+            "type": "stdio",
+            "command": "node",
+            "args": [
+                "/home/xxy/projects/deepseek-mcp/dist/index.js"
+            ]
+        }
+    }
+}
